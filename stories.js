@@ -289,5 +289,8 @@ tr:[
 "곧 부엌에 좋은 냄새가 가득했어요. 암탉은 따뜻하고 갓 구운 빵 한 덩이를 오븐에서 꺼냈어요. \"누가 이 빵 먹는 걸 도와줄래?\" 암탉이 물었어요.",
 "\"내가 할게!\" 오리가 말했어요. \"내가 할게!\" 고양이가 말했어요. \"내가 할게!\" 개가 말했어요. 하지만 작은 빨간 암탉은 고개를 저었어요. \"아니, 안 돼. 내가 밀을 심고, 베고, 방앗간에 가져가고, 빵을 구웠잖아. 이제 내 병아리들과 함께 먹을 거야.\"",
 "오리와 고양이와 개는 미안한 마음이 들었어요. 그날부터 친구들은 돕는 법을 배웠어요. 그리고 작은 빨간 암탉은 아주 행복했어요.",
-"끝."]}
+"끝."]},
+{title:"The Fox and the Grapes",ko:"여우와 포도",emoji:"🍇",src:"Aesop's Fables (public domain)",
+text:["One hot summer day, a hungry fox was walking through a garden.","High above his head, he saw a bunch of big, purple grapes. They looked sweet and juicy.","\"What a lovely lunch!\" said the fox. He licked his lips.","He jumped up, but he could not reach the grapes. He jumped again and again. Still, the grapes were too high.","The fox took a few steps back and ran as fast as he could. He jumped with all his might, but he missed once more.","At last the fox sat down. He was tired and his legs hurt. He looked up at the grapes and sighed.","\"Oh, who wants those grapes anyway?\" he said. \"I am sure they are sour.\"","Then he lifted his nose and walked away. A little bird in the tree smiled and said, \"It is easy to say that something is bad when you cannot have it.\"","The End."],
+tr:["어느 더운 여름날, 배고픈 여우가 정원을 걷고 있었어요.","머리 위 높은 곳에 크고 보랏빛인 포도송이가 보였어요. 달고 즙이 많아 보였어요.","\"정말 멋진 점심이야!\" 여우가 말했어요. 여우는 입맛을 다셨어요.","여우는 펄쩍 뛰었지만 포도에 닿지 않았어요. 뛰고 또 뛰었지만 포도는 너무 높았어요.","여우는 몇 걸음 뒤로 물러났다가 있는 힘껏 달려가 뛰어올랐어요. 하지만 또 닿지 못했어요.","마침내 여우는 주저앉았어요. 몹시 지치고 다리도 아팠어요. 여우는 포도를 올려다보며 한숨을 쉬었어요.","\"흥, 저 포도를 누가 먹고 싶대? 분명 신 포도일 거야.\" 여우가 말했어요.","그러고는 코를 치켜들고 걸어갔어요. 나무 위의 작은 새가 웃으며 말했어요. \"갖지 못하면 나쁘다고 말하기 쉬운 법이지.\"","끝."]}
 ];
